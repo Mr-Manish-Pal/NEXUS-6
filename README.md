@@ -212,7 +212,7 @@ The primary hardware platform is the ESP32 family of microcontrollers.
 ### Core Hardware
 
 | Hardware | Purpose |
-|---|---|
+-----------------------
 | ESP32 development boards | Host and client controllers |
 | Sensor modules | Environmental and proximity measurements |
 | Wi-Fi-capable network | Communication between the nodes |
